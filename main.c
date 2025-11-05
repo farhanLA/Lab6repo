@@ -1,3 +1,5 @@
+// Edited by Farhan for Lab6 Git branch test
+
 /*
  * main.c
  * Demonstration of Make Utility using mathutils library
@@ -7,7 +9,8 @@
 #include <stdio.h>
 #include "mathutils.h"
 
-int main(void) {
+int main(void)
+{
     int x = 10;
     int y = 5;
 
